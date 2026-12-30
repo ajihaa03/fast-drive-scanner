@@ -1,0 +1,295 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create requirements.txt with google-api-python-client, google-auth-httplib2, google-auth-oauthlib": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444720746
+      },
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444781431
+      }
+    ],
+    "1.2 Install dependencies using pip": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444721118
+      },
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444783383
+      }
+    ],
+    "2.1 Create authenticate_google_apis() function": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444724710
+      }
+    ],
+    "2.2 Implement OAuth2 flow with credentials.json": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444725195
+      }
+    ],
+    "2.3 Implement token.json storage and refresh logic": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444725586
+      }
+    ],
+    "2.4 Add error handling for missing credentials": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444725727
+      }
+    ],
+    "3.1 Create read_spreadsheet_data() function": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444725823
+      }
+    ],
+    "3.2 Read Sheet1 range A2:AJ with Sheets API": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444725910
+      }
+    ],
+    "3.3 Parse columns B-J into location identifiers": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726081
+      }
+    ],
+    "3.4 Check column A for existing Drive links and mark rows to skip": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726190
+      }
+    ],
+    "4.1 Create scan_drive_folders() function": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726308
+      }
+    ],
+    "4.2 Implement pagination with pageSize=1000": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726391
+      }
+    ],
+    "4.3 Build recursive folder tree starting from root": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726488
+      }
+    ],
+    "4.4 Filter and process TAHAP folders and UID subfolders": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726601
+      }
+    ],
+    "4.5 Build in-memory index with folder paths and file lists": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726716
+      }
+    ],
+    "5.1 Create match_row_to_folder() function": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726810
+      }
+    ],
+    "5.2 Implement priority 1 matching (KODE_UNIK, KODE_TAHAP)": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726897
+      }
+    ],
+    "5.3 Implement priority 2 matching (DESA+DUSUN, DESA+KECAMATAN/KABUPATEN)": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444726991
+      }
+    ],
+    "5.4 Add case-insensitive and whitespace normalization": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727104
+      }
+    ],
+    "5.5 Implement logic to select most specific match when multiple folders match": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727249
+      }
+    ],
+    "6.1 Create detect_documents() function": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727340
+      }
+    ],
+    "6.2 Implement regex patterns for BAPHP, ABD, TUG, SLO, BOQ": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727426
+      }
+    ],
+    "6.3 Apply case-insensitive matching across all files in folder": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727524
+      }
+    ],
+    "6.4 Return boolean status dict for each document type": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727620
+      }
+    ],
+    "7.1 Create update_spreadsheet_batch() function": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727716
+      }
+    ],
+    "7.2 Build HYPERLINK formula for column A": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727841
+      }
+    ],
+    "7.3 Prepare boolean values for columns AF-AJ": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444727931
+      }
+    ],
+    "7.4 Group updates by UID_UIW": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728025
+      }
+    ],
+    "7.5 Execute batchUpdate with valueInputOption='USER_ENTERED'": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728119
+      }
+    ],
+    "8.1 Create main() function that coordinates all modules": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728211
+      }
+    ],
+    "8.2 Add startup and completion logging": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728307
+      }
+    ],
+    "8.3 Add per-UID progress logging (processing, updated, skipped counts)": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728391
+      }
+    ],
+    "8.4 Implement error handling with graceful degradation": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728475
+      }
+    ],
+    "8.5 Add try-except blocks for API errors and quota limits": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728589
+      }
+    ],
+    "9.1 Test OAuth flow and authentication": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728691
+      }
+    ],
+    "9.2 Verify Drive scanning with pagination": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728794
+      }
+    ],
+    "9.3 Verify location matching accuracy": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728885
+      }
+    ],
+    "9.4 Verify document detection regex patterns": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444728978
+      }
+    ],
+    "9.5 Verify Sheets update with hyperlinks and checkboxes": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444729072
+      }
+    ],
+    "9.6 Verify row skipping logic for existing Drive links": [
+      {
+        "executionId": "4dfa638a-e3fd-411c-9723-6fe702247155",
+        "chatSessionId": "sess_175edc11-2aa0-4f20-8da3-87caf41377c4",
+        "timestamp": 1798444729155
+      }
+    ]
+  }
+}
